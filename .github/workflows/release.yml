@@ -72,7 +72,7 @@ jobs:
           done
           rm -f "$RUNNER_TEMP/cert.pem" "$RUNNER_TEMP/key.pem" "$RUNNER_TEMP/intermediate.pem"
       - name: List what is inside (software bill of materials)
-        uses: anchore/sbom-action@e22c389904149dbc22b58101806040fa8d37a610 # v0
+        uses: anchore/sbom-action@dfcb83b97731532d72be422cbc51ee64adb6fd56 # v0.24.4
         with:
           path: unpacked/quartet-qe-${{ env.VERSION }}
           format: cyclonedx-json
